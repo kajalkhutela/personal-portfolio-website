@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Premium AI engineering portfolio for Kajal Khutela, B.Tech CSE AI & ML student, machine learning developer, and hackathon participant.">
+  <title>Kajal Khutela | AI & ML Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader">
+    <div class="loader-ring"></div>
+    <span>Kajal.</span>
+  </div>
+
+  <canvas id="particles" aria-hidden="true"></canvas>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar">
+      <a href="#home" class="logo" aria-label="Kajal portfolio home">Kajal<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orbit" aria-hidden="true">
+        <i class="fa-brands fa-python"></i>
+        <i class="fa-solid fa-brain"></i>
+        <i class="fa-solid fa-network-wired"></i>
+        <i class="fa-solid fa-code"></i>
+      </div>
+      <div class="hero-content reveal">
+        <p class="eyebrow"><i class="fa-solid fa-sparkles"></i> AI portfolio / Machine learning / Innovation</p>
+        <h1>Kajal Khutela</h1>
+        <h2><span id="typingText"></span><span class="typing-caret">|</span></h2>
+        <p class="hero-tagline">Building intelligent solutions using AI, Machine Learning, NLP, Computer Vision, and real-world innovation.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary"><i class="fa-solid fa-layer-group"></i> View Projects</a>
+          <a href="#" class="btn secondary" download><i class="fa-solid fa-download"></i> Download Resume</a>
+          <a href="#contact" class="btn ghost"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+        </div>
+        <div class="social-row" aria-label="Social profiles">
+          <a href="https://github.com/kajalkhutela" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/kajal-khutela-1a0729387/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">About Me</p>
+        <h2>AI-minded engineer with a builder's mindset</h2>
+      </div>
+      <div class="about-grid">
+        <div class="profile-card glass reveal">
+          <div class="profile-visual">
+            <div class="profile-avatar">
+              <span>KK</span>
+            </div>
+            <div class="profile-chip chip-one"><i class="fa-solid fa-robot"></i> AI</div>
+            <div class="profile-chip chip-two"><i class="fa-solid fa-eye"></i> CV</div>
+            <div class="profile-chip chip-three"><i class="fa-solid fa-language"></i> NLP</div>
+          </div>
+          <h3>Kajal Khutela</h3>
+          <p>B.Tech CSE (AI & ML)</p>
+        </div>
+        <div class="about-copy glass reveal">
+          <p>Kajal Khutela is a B.Tech Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning with practical experience in developing AI-driven applications using Machine Learning, NLP, OpenCV, and intelligent automation. Passionate about solving real-world challenges through innovation and technology, she continuously explores modern AI systems and impactful digital solutions.</p>
+          <div class="stats-grid">
+            <div class="stat">
+              <strong data-count="3">0</strong>
+              <span>AI Projects Completed</span>
+            </div>
+            <div class="stat">
+              <strong data-count="5">0</strong>
+              <span>Certifications Earned</span>
+            </div>
+            <div class="stat">
+              <strong data-count="19">0</strong>
+              <span>Skill Badges</span>
+            </div>
+            <div class="stat">
+              <strong data-count="2">0</strong>
+              <span>Experience Roles</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Skills</p>
+        <h2>Technical stack for intelligent products</h2>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card glass reveal">
+          <i class="fa-solid fa-code"></i>
+          <h3>Programming Languages</h3>
+          <div class="skill-list">
+            <span data-level="92">Python</span>
+            <span data-level="78">C++</span>
+            <span data-level="72">C</span>
+            <span data-level="74">SQL</span>
+            <span data-level="80">JavaScript</span>
+          </div>
+        </article>
+        <article class="skill-card glass reveal">
+          <i class="fa-solid fa-window-maximize"></i>
+          <h3>Web Development</h3>
+          <div class="skill-list">
+            <span data-level="90">HTML</span>
+            <span data-level="88">CSS</span>
+          </div>
+        </article>
+        <article class="skill-card glass reveal">
+          <i class="fa-solid fa-brain"></i>
+          <h3>Machine Learning & AI</h3>
+          <div class="skill-list">
+            <span data-level="84">NLP</span>
+            <span data-level="78">TensorFlow</span>
+            <span data-level="82">OpenCV</span>
+            <span data-level="80">Regression</span>
+            <span data-level="82">Classification</span>
+          </div>
+        </article>
+        <article class="skill-card glass reveal">
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+          <h3>Tools & Platforms</h3>
+          <div class="skill-list">
+            <span data-level="86">Git</span>
+            <span data-level="88">GitHub</span>
+            <span data-level="90">VS Code</span>
+            <span data-level="84">Jupyter Notebook</span>
+            <span data-level="86">Google Colab</span>
+            <span data-level="72">Firebase</span>
+          </div>
+        </article>
+        <article class="skill-card glass reveal">
+          <i class="fa-solid fa-chart-line"></i>
+          <h3>Data Analysis</h3>
+          <div class="skill-list">
+            <span data-level="88">Pandas</span>
+            <span data-level="86">NumPy</span>
+            <span data-level="78">Matplotlib</span>
+            <span data-level="76">Seaborn</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section timeline-section" id="experience">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Experience</p>
+        <h2>Practical learning through real initiatives</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span>Dec 2025 - Mar 2026</span>
+            <h3>AI / Machine Learning Intern</h3>
+            <p>UptoSkill</p>
+            <ul>
+              <li>Worked on practical machine learning projects</li>
+              <li>Performed data preprocessing and EDA</li>
+              <li>Developed predictive models</li>
+              <li>Collaborated under mentorship</li>
+            </ul>
+          </div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <span>Dec 2025 - Jan 2026</span>
+            <h3>Campus Ambassador</h3>
+            <p>EDC IIT Delhi</p>
+            <ul>
+              <li>Represented EDC IIT Delhi</li>
+              <li>Promoted entrepreneurship initiatives</li>
+              <li>Conducted outreach campaigns</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Featured Projects</p>
+        <h2>AI systems built for real-world use cases</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="project-card glass reveal">
+          <div class="project-icon"><i class="fa-solid fa-newspaper"></i></div>
+          <h3>ProblemFinder AI</h3>
+          <p>Developed an AI-powered platform that extracts real-world problems from live news using NLP techniques, API integration, and dynamic dashboards.</p>
+          <div class="badges">
+            <span>Python</span>
+            <span>NLP</span>
+            <span>APIs</span>
+          </div>
+          <div class="project-actions">
+            <a href="#"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Preview</a>
+          </div>
+        </article>
+        <article class="project-card glass reveal">
+          <div class="project-icon"><i class="fa-solid fa-hand"></i></div>
+          <h3>ASL Gesture Recognition System</h3>
+          <p>Built a CNN-based real-time gesture recognition system supporting 26 alphabet classes with text-to-speech accessibility features.</p>
+          <div class="badges">
+            <span>TensorFlow</span>
+            <span>OpenCV</span>
+            <span>CNN</span>
+          </div>
+          <div class="project-actions">
+            <a href="#"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Preview</a>
+          </div>
+        </article>
+        <article class="project-card glass reveal">
+          <div class="project-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <h3>AI Internship Recommendation System</h3>
+          <p>Designed an intelligent recommendation engine suggesting internships based on skills and feature similarity matching.</p>
+          <div class="badges">
+            <span>Machine Learning</span>
+            <span>Similarity</span>
+            <span>Recommender</span>
+          </div>
+          <div class="project-actions">
+            <a href="#"><i class="fa-brands fa-github"></i> Code</a>
+            <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i> Preview</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section certifications" id="certifications">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Certifications & Achievements</p>
+        <h2>Learning signals recruiters can scan fast</h2>
+      </div>
+      <div class="cert-grid">
+        <article class="cert-card glass reveal"><i class="fa-solid fa-chart-pie"></i><h3>Deloitte Data Analytics Certificate</h3></article>
+        <article class="cert-card glass reveal"><i class="fa-brands fa-microsoft"></i><h3>Microsoft MCP Session Certificate</h3></article>
+        <article class="cert-card glass reveal"><i class="fa-brands fa-google"></i><h3>Google Cloud - 19 Skill Badges</h3></article>
+        <article class="cert-card glass reveal"><i class="fa-solid fa-trophy"></i><h3>GDG HackFest Participation</h3></article>
+        <article class="cert-card glass reveal"><i class="fa-solid fa-certificate"></i><h3>Simplilearn C Programming Certification</h3></article>
+      </div>
+    </section>
+
+    <section class="section education" id="education">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Education</p>
+        <h2>Academic foundation in AI and software engineering</h2>
+      </div>
+      <div class="education-grid">
+        <article class="education-card glass reveal">
+          <span>2024 - 2028</span>
+          <h3>Shri Vishwakarma Skill University</h3>
+          <p>B.Tech in Computer Science Engineering (AI & ML)</p>
+        </article>
+        <article class="education-card glass reveal">
+          <span>2023</span>
+          <h3>Haryana Senior Secondary School, Palwal</h3>
+          <p>Class XII - Science Stream</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's connect for internships, hackathons, and AI projects</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info glass reveal">
+          <a href="mailto:24ugcse124@svsu.ac.in" class="contact-link"><i class="fa-solid fa-envelope"></i><span>24ugcse124@svsu.ac.in</span></a>
+          <a href="tel:+919817092855" class="contact-link"><i class="fa-solid fa-phone"></i><span>+91 9817092855</span></a>
+          <div class="contact-link"><i class="fa-solid fa-location-dot"></i><span>Haryana, India</span></div>
+          <div class="contact-socials">
+            <a href="https://github.com/kajalkhutela" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="https://www.linkedin.com/in/kajal-khutela-1a0729387/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+          </div>
+        </div>
+        <form class="contact-form glass reveal">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="your@email.com" required>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" placeholder="Tell me about an opportunity or collaboration" required></textarea>
+          </label>
+          <button type="submit" class="btn primary"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Designed & Developed by Kajal Khutela</p>
+    <div class="footer-socials">
+      <a href="https://github.com/kajalkhutela" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/kajal-khutela-1a0729387/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
